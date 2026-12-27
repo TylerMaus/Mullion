@@ -1,0 +1,25 @@
+Mullion for Mac
+Requires macOS 14 or newer. Works on Apple silicon and Intel.
+
+1. Double-click Install Mullion.
+2. Click Install for Me. This places Mullion in your home folder under Applications.
+3. Click Open Mullion, then eject the Install Mullion disk image in Finder.
+4. To move windows, open System Settings → Privacy & Security → Accessibility.
+   Turn on Mullion and return to the app.
+
+Already enabled? If you still see Setup required, try restarting your Mac
+and reopening Mullion. The sidebar shows Access granted once macOS confirms
+permission. Click Already enabled? in Mullion for more help.
+
+Look for the M in the menu bar at the top of your screen. Click it to snap
+the front window or open the full organizer. You can close the organizer
+and keep using the menu. To keep the M after signing in, turn on Open at
+login in Mullion’s Settings.
+
+To try it, open two windows. Press Control + Option + Left Arrow in one
+and Control + Option + Right Arrow in the other.
+
+If you’re updating, choose Quit Mullion from the M menu before installing.
+Your profiles and shortcuts stay on this Mac.
+
+For help, visit https://github.com/TylerMaus/Mullion

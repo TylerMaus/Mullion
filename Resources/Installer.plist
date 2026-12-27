@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Install Mullion</string>
+    <key>CFBundleDisplayName</key><string>Install Mullion</string>
+    <key>CFBundleExecutable</key><string>MullionInstaller</string>
+    <key>CFBundleIdentifier</key><string>app.mullion.installer</string>
+    <key>CFBundleIconFile</key><string>Mullion.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>NSHumanReadableCopyright</key><string>Copyright © 2026 TylerMaus. BSD 2-Clause License.</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>
